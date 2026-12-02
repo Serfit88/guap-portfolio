@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный сайт-визитка студента ГУАП. Прикладной искусственный интеллект, анализ данных, веб-разработка и учебные проекты.">
+  <meta name="theme-color" content="#11111b">
+  <title>От кода к данным — сайт-визитка студента ГУАП</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#home">К содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="wordmark" href="#home"><img src="assets/mark.svg" width="36" height="36" alt=""><span>Портфолио <small>ГУАП</small></span></a>
+      <nav aria-label="Основная навигация">
+        <a href="#home">Главная</a><a href="#about">Обо мне</a><a href="#work">Проекты</a><a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Студент ГУАП <b>·</b> 09.03.03</p>
+        <h1>От кода<br><em>к данным.</em></h1>
+        <p class="intro">Я Сергей Футорянов, студент ГУАП. Пишу программы на Python, создаю сайты на HTML и CSS и хочу научиться работать с данными.</p>
+        <a class="button" href="#work">Смотреть проекты</a>
+      </div>
+      <figure class="hero-art">
+        <img id="portrait" class="photo" src="assets/sergey.webp" width="640" height="640" alt="Сергей Футорянов с укулеле">
+      </figure>
+    </section>
+    <section class="about" id="about">
+      <div class="wrap about-layout">
+        <div>
+          <p class="eyebrow"><span></span> Обо мне</p>
+          <h2>Где я сейчас</h2>
+          <dl class="facts">
+            <div><dt>Студент</dt><dd data-name>Футорянов Сергей Денисович</dd></div>
+            <div><dt>Группа</dt><dd id="group">4614</dd></div>
+            <div><dt>Направление</dt><dd>09.03.03 «Прикладная информатика»</dd></div>
+            <div><dt>Профиль</dt><dd>«Прикладной искусственный интеллект и наука о данных»</dd></div>
+          </dl>
+        </div>
+        <div class="story">
+          <article><h3>Как я понимаю программу</h3><p>Для меня анализ данных начинается с вопроса. Сначала нужно понять задачу, собрать и проверить данные, а затем выбрать метод и оценить результат. Больше всего меня интересует, как соединить модель с приложением, чтобы результатом мог воспользоваться человек без опыта в программировании.</p></article>
+          <article><h3>Почему я выбрал этот профиль</h3><p>В веб-разработке меня увлекает момент, когда идея становится рабочим интерфейсом. Теперь хочу разобраться, как данные помогают таким системам давать более точные рекомендации и автоматизировать рутинные задачи.</p></article>
+          <article><h3>К чему я хочу прийти</h3><p>В ближайшие годы хочу углубить знания Python, освоить SQL, собрать несколько проектов с открытыми данными и попробовать себя на профильном хакатоне. После выпуска рассматриваю работу аналитиком данных с постепенным переходом к прикладному машинному обучению.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="work wrap" id="work">
+      <p class="eyebrow"><span></span> Портфолио</p>
+      <h2>Учебные проекты</h2>
+      <p class="section-intro">Пишу программы на Python для решения задач, верстаю сайты на HTML и CSS и знакомлюсь с Docker.</p>
+      <div class="gallery">
+        <article class="card">
+          <img src="assets/football.svg" width="600" height="360" alt="Векторная иллюстрация футбольного сайта с карточками игроков" loading="lazy">
+          <div class="card-copy"><h3>Футбольный сайт</h3><p>Карточки игроков, клубная статистика и каталог атрибутики в одном интерфейсе.</p><span>HTML · CSS · JavaScript</span></div>
+        </article>
+        <article class="card">
+          <img src="assets/santa.svg" width="600" height="360" alt="Векторная иллюстрация подарка и карточек участников жеребьёвки" loading="lazy">
+          <div class="card-copy"><h3>Тайный Санта</h3><p>Учебный интерфейс для групповой жеребьёвки со списками пожеланий участников.</p><span>Веб-интерфейс · Формы</span></div>
+        </article>
+        <article class="card">
+          <img src="assets/docker.svg" width="600" height="360" alt="Векторная иллюстрация контейнеров в окне терминала" loading="lazy">
+          <div class="card-copy"><h3>Лабораторная по Docker</h3><p>Знакомство с контейнерами и практикой запуска учебных сервисов в отдельном окружении.</p><span>Docker · Командная строка</span></div>
+        </article>
+      </div>
+      <p class="practice"><strong>Опыт и достижения</strong> Сейчас мой профильный опыт складывается из учебных проектов и лабораторных работ. Следующая цель — собрать проект с открытыми данными и принять участие в профильном мероприятии.</p>
+    </section>
+    <section class="contacts" id="contacts">
+      <div class="wrap contact-layout">
+        <div>
+          <p class="eyebrow"><span></span> Контакты</p>
+          <h2>Связаться со мной</h2>
+          <p>Если хотите обсудить учебный проект или обменяться опытом, напишите мне.</p>
+          <div class="contact-links">
+            <a id="email-link" href="mailto:sfutorianov08@mail.ru">sfutorianov08@mail.ru</a>
+            <a id="phone-link" href="tel:+79312677905">+7 (931) 267-79-05</a>
+          </div>
+          
+        </div>
+        <form id="feedback" aria-describedby="form-note">
+          <label for="visitor-name">Имя</label>
+          <input id="visitor-name" name="name" autocomplete="name" required maxlength="100">
+          <label for="visitor-email">Email</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" required maxlength="254">
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" required maxlength="2000"></textarea>
+          <button class="button" type="submit">Подготовить письмо</button>
+          <p id="form-note" class="note">Форма откроет черновик письма в почтовом приложении.</p>
+          <p id="form-status" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <p>© 2026 <span data-name>Футорянов Сергей Денисович</span></p>
+      <div class="socials" aria-label="Социальные сети">
+        <a id="telegram" aria-label="Telegram" href="https://t.me/Kibabra2" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 2 11l5 2 2 6 3-4 5 4 5-16ZM7 13l11-7-8 9"/></svg></a>
+        <a id="vk" aria-label="ВКонтакте" href="https://vk.ru/sergfut193" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7c.5 6.5 4.5 10 10 10v-4c2.4.3 4 1.8 5 4h3c-1-2.7-2.7-4.4-4.5-5.3C18.4 10.6 20 8.9 20.5 7h-3c-.9 2.4-2.4 3.8-4.5 4V7h-3v6.2C8 12.5 6.5 10.3 6 7Z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
