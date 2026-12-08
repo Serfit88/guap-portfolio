@@ -71,9 +71,11 @@ h3 { font-size: clamp(1.18rem, 2vw, 1.48rem); line-height: 1.2; letter-spacing: 
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.85rem, 2.2vw, 1.5rem); }
 .card { --card-accent: #d3fae5; --card-text: #145335; overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; background: var(--white); transition: transform .18s, box-shadow .18s; }
 .card-santa { --card-accent: #fce1f0; --card-text: #742751; }
-.card-docker { --card-accent: #e8e3ff; --card-text: #3722a7; }
+.card-obsidian { --card-accent: #e8e3ff; --card-text: #3722a7; }
+.card-proforg { --card-accent: #e2edff; --card-text: #20418f; }
+.card-decor { --card-accent: #fae9db; --card-text: #754121; }
 .card:hover { transform: translateY(-4px); box-shadow: 0 .8rem 1.7rem #33287719; }
-.card img { width: 100%; height: auto; }
+.card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; background: #f1eff6; border-bottom: 1px solid var(--line); }
 .card-copy { padding: clamp(.95rem, 2vw, 1.3rem); }
 .card p { margin: .5rem 0 .85rem; }
 .card span { display: inline-block; border-radius: .45rem; padding: .18rem .48rem; background: var(--card-accent); color: var(--card-text); font-size: .86rem; font-weight: 650; }
