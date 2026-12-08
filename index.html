@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Учебный сайт-визитка студента ГУАП. Прикладной искусственный интеллект, анализ данных, веб-разработка и учебные проекты.">
-  <meta name="theme-color" content="#11111b">
+  <meta name="theme-color" content="#f8f7f2">
   <title>От кода к данным — сайт-визитка студента ГУАП</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -21,21 +21,32 @@
     </div>
   </header>
   <main>
-    <section class="hero wrap" id="home">
+    <section class="hero" id="home">
+      <div class="wrap hero-layout">
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Студент ГУАП <b>·</b> 09.03.03</p>
+        <p class="eyebrow"> Студент ГУАП <b>·</b> 09.03.03</p>
         <h1>От кода<br><em>к данным.</em></h1>
         <p class="intro">Я Сергей Футорянов, студент ГУАП. Пишу программы на Python, создаю сайты на HTML и CSS и хочу научиться работать с данными.</p>
-        <a class="button" href="#work">Смотреть проекты</a>
+        <div class="hero-actions">
+          <a class="button" href="#work">Смотреть проекты</a>
+          <a class="button button-outline" href="#contacts">Связаться</a>
+        </div>
+        <ul class="skills" aria-label="Технологии">
+          <li>Python</li><li>HTML</li><li>CSS</li><li>Docker</li>
+        </ul>
       </div>
       <figure class="hero-art">
+        <div class="photo-frame">
         <img id="portrait" class="photo" src="assets/sergey.webp" width="640" height="640" alt="Сергей Футорянов с укулеле">
+        </div>
+        <figcaption>Сергей Футорянов <span>ГУАП · 4614</span></figcaption>
       </figure>
+      </div>
     </section>
     <section class="about" id="about">
       <div class="wrap about-layout">
         <div>
-          <p class="eyebrow"><span></span> Обо мне</p>
+          <p class="eyebrow"> Обо мне</p>
           <h2>Где я сейчас</h2>
           <dl class="facts">
             <div><dt>Студент</dt><dd data-name>Футорянов Сергей Денисович</dd></div>
@@ -52,19 +63,19 @@
       </div>
     </section>
     <section class="work wrap" id="work">
-      <p class="eyebrow"><span></span> Портфолио</p>
+      <p class="eyebrow"> Портфолио</p>
       <h2>Учебные проекты</h2>
       <p class="section-intro">Пишу программы на Python для решения задач, верстаю сайты на HTML и CSS и знакомлюсь с Docker.</p>
       <div class="gallery">
-        <article class="card">
+        <article class="card card-football">
           <img src="assets/football.svg" width="600" height="360" alt="Векторная иллюстрация футбольного сайта с карточками игроков" loading="lazy">
           <div class="card-copy"><h3>Футбольный сайт</h3><p>Карточки игроков, клубная статистика и каталог атрибутики в одном интерфейсе.</p><span>HTML · CSS · JavaScript</span></div>
         </article>
-        <article class="card">
+        <article class="card card-santa">
           <img src="assets/santa.svg" width="600" height="360" alt="Векторная иллюстрация подарка и карточек участников жеребьёвки" loading="lazy">
           <div class="card-copy"><h3>Тайный Санта</h3><p>Учебный интерфейс для групповой жеребьёвки со списками пожеланий участников.</p><span>Веб-интерфейс · Формы</span></div>
         </article>
-        <article class="card">
+        <article class="card card-docker">
           <img src="assets/docker.svg" width="600" height="360" alt="Векторная иллюстрация контейнеров в окне терминала" loading="lazy">
           <div class="card-copy"><h3>Лабораторная по Docker</h3><p>Знакомство с контейнерами и практикой запуска учебных сервисов в отдельном окружении.</p><span>Docker · Командная строка</span></div>
         </article>
@@ -74,7 +85,7 @@
     <section class="contacts" id="contacts">
       <div class="wrap contact-layout">
         <div>
-          <p class="eyebrow"><span></span> Контакты</p>
+          <p class="eyebrow"> Контакты</p>
           <h2>Связаться со мной</h2>
           <p>Если хотите обсудить учебный проект или обменяться опытом, напишите мне.</p>
           <div class="contact-links">

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
-<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#213e39"/><stop offset="1" stop-color="#142621"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9de9d2" opacity=".13"/></pattern></defs>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#44db91"/><stop offset="1" stop-color="#1da976"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9de9d2" opacity=".13"/></pattern></defs>
 <path d="M0 0h600v360H0z" fill="url(#g)"/><path d="M0 0h600v360H0z" fill="url(#grid)"/>
-<g fill="none" stroke="#59a993" stroke-width="2" opacity=".52"><rect x="38" y="46" width="524" height="268" rx="8"/><path d="M300 46v268m-262-193h73v118H38m524-118h-73v118h73"/><circle cx="300" cy="180" r="52"/></g>
-<g transform="rotate(-8 300 180)"><rect x="117" y="82" width="366" height="195" rx="13" fill="#122720" stroke="#81d3b9" stroke-width="2"/><path d="M118 113h364" stroke="#467a6a"/><circle cx="136" cy="98" r="3" fill="#a7ebd8"/><circle cx="148" cy="98" r="3" fill="#6ba68f"/><circle cx="160" cy="98" r="3" fill="#467a6a"/>
+<g fill="none" stroke="#0f674d" stroke-width="2" opacity=".52"><rect x="38" y="46" width="524" height="268" rx="8"/><path d="M300 46v268m-262-193h73v118H38m524-118h-73v118h73"/><circle cx="300" cy="180" r="52"/></g>
+<g transform="rotate(-8 300 180)"><rect x="117" y="82" width="366" height="195" rx="13" fill="#15493d" stroke="#dcffdb" stroke-width="2"/><path d="M118 113h364" stroke="#467a6a"/><circle cx="136" cy="98" r="3" fill="#a7ebd8"/><circle cx="148" cy="98" r="3" fill="#6ba68f"/><circle cx="160" cy="98" r="3" fill="#467a6a"/>
 <g fill="#285347"><rect x="143" y="134" width="91" height="113" rx="7"/><rect x="254" y="134" width="91" height="113" rx="7"/><rect x="365" y="134" width="91" height="113" rx="7"/></g>
 <g fill="#a7ebd8"><circle cx="188" cy="164" r="13"/><circle cx="299" cy="164" r="13"/><circle cx="410" cy="164" r="13"/><path d="M167 200a21 17 0 0 1 42 0Zm111 0a21 17 0 0 1 42 0Zm111 0a21 17 0 0 1 42 0Z"/></g><path d="M157 220h62m49 0h62m49 0h62m-284 11h34m77 0h34m77 0h34" stroke="#73b9a2" stroke-width="3" stroke-linecap="round"/></g>
 </svg>
