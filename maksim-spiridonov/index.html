@@ -43,7 +43,7 @@
     .outline { background:transparent; color:var(--ink); border-color:#c4b8df; }
     .outline:hover { background:#ece5ff; }
     .portrait { position:relative; margin:0; padding:clamp(.7rem,2vw,1.6rem); border-radius:1.7rem; background:radial-gradient(circle,#fff6 1px,transparent 1.5px) 0 0/16px 16px,linear-gradient(145deg,#8859e8,#4822a5); box-shadow:.65rem .65rem 0 var(--lime); }
-    .portrait img { width:100%; aspect-ratio:4/4.5; object-fit:cover; object-position:center 25%; border-radius:1.03rem; border:2px solid #ffffffbd; }
+    .portrait img { width:100%; height:auto; aspect-ratio:4/4.5; object-fit:cover; object-position:center 25%; border-radius:1.03rem; border:2px solid #ffffffbd; }
     .portrait figcaption { margin-top:.5rem; color:var(--white); font-size:.88rem; font-weight:700; }
     .about { background:#eee8fb; border-block:1px solid #e8def7; }
     .split { display:grid; grid-template-columns:.75fr 1.25fr; align-items:start; gap:clamp(1.4rem,6vw,5.25rem); padding-block:clamp(3rem,6vw,5.5rem); }
@@ -57,7 +57,7 @@
     .card { overflow:hidden; background:var(--white); border:1px solid var(--line); border-radius:1.12rem; }
     .preview { position:relative; display:block; width:100%; padding:0; border:0; border-bottom:1px solid var(--line); cursor:zoom-in; background:#f0edf7; }
     .preview:focus-visible { outline-offset:-4px; }
-    .preview img { width:100%; aspect-ratio:16/9; object-fit:contain; }
+    .preview img { width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; }
     .zoom { position:absolute; right:.7rem; bottom:.7rem; display:grid; place-items:center; background:#262039e8; color:var(--white); width:2.25rem; height:2.25rem; border-radius:.55rem; font-size:1.35rem; line-height:1; }
     .card-copy { padding:clamp(1rem,2vw,1.45rem); }
     .card-copy p { margin:.6rem 0 .9rem; color:var(--muted); }
