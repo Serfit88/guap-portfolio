@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Сайт-визитка Максима Спиридонова. Веб-страницы, учебный тренажёр и планирование проектов.">
+  <meta name="description" content="Сайт-визитка Максима Спиридонова, студента ГУАП. Учебные проекты, интерес к прикладному ИИ и профессиональные планы.">
   <title>Максим Дмитриевич Спиридонов — портфолио</title>
   <style>
     :root {
@@ -61,11 +61,18 @@
     .portrait figcaption { padding: .72rem .95rem; border-radius: 0 0 calc(1.1rem - 1px) calc(1.1rem - 1px); background: #132d2b; color: #e8faf6; font-size: .9rem; font-weight: 720; }
     .about { background: #ccede2; color: var(--dark-ink); }
     .split { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); align-items: start; gap: clamp(1.35rem, 6vw, 5rem); padding-block: clamp(3.1rem, 6vw, 5.3rem); }
-    .about .text { color: #274643; }
-    .about .text p:first-child { margin-top: 0; }
-    .tags { display: flex; flex-wrap: wrap; gap: .46rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
-    .tags li, .tag { display: inline-block; border-radius: 999px; padding: .24rem .7rem; font-size: .86rem; font-weight: 690; }
-    .tags li { color: #23413d; border: 1px solid #7eb3a4; }
+    .profile { padding-block: clamp(3.1rem, 6vw, 5.3rem); }
+    .profile-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr); gap: clamp(1.3rem, 5vw, 4.5rem); align-items: start; }
+    .profile-lead { max-width: 35rem; margin: 1.15rem 0 0; color: #274643; font-size: clamp(1.05rem, 1.5vw, 1.17rem); }
+    .profile-facts { margin: 0; padding: 1.1rem clamp(1rem, 2.8vw, 1.65rem); background: #e5f7f0; border: 1px solid #9bc9bb; border-radius: 1.05rem; }
+    .profile-facts div + div { border-top: 1px solid #b2d8cb; padding-top: .65rem; margin-top: .65rem; }
+    .profile-facts dt { font-size: .85rem; color: #365951; }
+    .profile-facts dd { margin: .15rem 0 0; font-weight: 720; overflow-wrap: anywhere; }
+    .profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.25rem); margin-top: clamp(1.5rem, 4vw, 2.5rem); }
+    .profile-card { padding: clamp(1.05rem, 2.6vw, 1.65rem); border: 1px solid #9bc9bb; border-radius: 1.05rem; background: #e5f7f0; }
+    .profile-card p { margin: .65rem 0 0; color: #274643; }
+    .profile-results { grid-column: 1 / -1; background: #b7dfd1; }
+    .profile-link { display: inline-block; margin-top: .75rem; color: #173c34; font-weight: 730; text-underline-offset: .2em; }
     .projects { padding-block: clamp(3.3rem, 6.7vw, 6rem); }
     .projects > .intro { margin-top: .75rem; margin-bottom: 1.75rem; }
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.9rem, 2.4vw, 1.75rem); }
@@ -102,7 +109,7 @@
       .bar { flex-wrap: wrap; padding-top: .55rem; gap: 0; }
       nav { width: 100%; justify-content: space-between; }
       nav a { padding-inline: .24rem; }
-      .hero-grid, .split { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid, .split, .profile-intro, .profile-grid { grid-template-columns: minmax(0, 1fr); }
       .portrait { width: min(100% - .9rem, 25rem); }
     }
     @media (max-width: 550px) { .grid { grid-template-columns: minmax(0, 1fr); } }
@@ -145,14 +152,50 @@
       </div>
     </section>
     <section class="about" id="about">
-      <div class="wrap split">
-        <h2>Обо мне</h2>
-        <div class="text">
-          <p>Я учусь в ГУАП, в группе 4616. Меня интересует, как от идеи и списка задач перейти к интерфейсу, которым удобно пользоваться. В учебных работах я пробую разные форматы: от календарного плана разработки до лендинга и тренажёра с карточками.</p>
-          <p>В портфолио можно рассмотреть каждый скриншот в полном размере и сравнить, как оформление и навигация меняются в зависимости от задачи проекта.</p>
-          <ul class="tags" aria-label="Темы работ">
-            <li>Веб-вёрстка</li><li>Планирование</li><li>Учебные интерфейсы</li>
-          </ul>
+      <div class="wrap profile">
+        <div class="profile-intro">
+          <div>
+            <h2>Обо мне</h2>
+            <p class="profile-lead">Я Максим Дмитриевич Спиридонов, студент ГУАП. Меня интересует, как от идеи и списка задач перейти к интерфейсу, которым удобно пользоваться, и как данные помогают сделать его полезнее.</p>
+          </div>
+          <dl class="profile-facts" aria-label="Сведения об обучении">
+            <div>
+              <dt>Группа</dt>
+              <dd>4616</dd>
+            </div>
+            <div>
+              <dt>Направление подготовки</dt>
+              <dd>09.03.03 «Прикладная информатика»</dd>
+            </div>
+            <div>
+              <dt>Образовательная программа</dt>
+              <dd>Прикладной искусственный интеллект и наука о данных</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="profile-grid">
+          <article class="profile-card">
+            <h3>Как я понимаю программу</h3>
+            <p>Для меня прикладной ИИ начинается с конкретной задачи. Сначала нужно собрать и проверить данные, затем выбрать способ анализа или обучить модель, оценить ошибки и понять, можно ли использовать результат в приложении. Особенно интересно узнать, как строятся рекомендации и как проверить, действительно ли они помогают пользователю.</p>
+          </article>
+          <article class="profile-card">
+            <h3>Почему я выбрал этот профиль</h3>
+            <p>В учебных работах мне нравится продумывать, что пользователь увидит первым и какие действия сможет выполнить. Я выбрал этот профиль, потому что хочу дополнить навыки разработки умением работать с данными, проверять гипотезы и применять машинное обучение там, где оно помогает решить задачу.</p>
+          </article>
+          <article class="profile-card">
+            <h3>Интересы и навыки в ИТ</h3>
+            <p>В учебных проектах практикую вёрстку на HTML и CSS, продумываю навигацию и разбиваю разработку на этапы в диаграмме Ганта. Хочу глубже освоить Python и SQL, научиться готовить данные и делать на их основе понятные визуализации.</p>
+          </article>
+          <article class="profile-card">
+            <h3>Профессиональные планы</h3>
+            <p>В ближайшие годы хочу собрать несколько проектов с открытыми данными и попробовать себя на профильном хакатоне. После выпуска рассматриваю работу аналитиком данных в команде цифрового продукта. Мне было бы интересно искать закономерности в поведении пользователей, проверять продуктовые гипотезы и со временем применять машинное обучение в таких задачах.</p>
+          </article>
+          <article class="profile-card profile-results">
+            <h3>Учебные результаты и мероприятия</h3>
+            <p>В портфолио собрал четыре работы: план веб-приложения со сканвордами, лендинги «Кофейный котик» и «КодКэт», а также учебный тренажёр для подготовки к конкурсу «Лучший профорг». В дальнейшем хочу проверить свои навыки на профильных мастер-классах и хакатонах.</p>
+            <a class="profile-link" href="#work">Посмотреть учебные работы</a>
+          </article>
         </div>
       </div>
     </section>
