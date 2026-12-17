@@ -71,7 +71,8 @@
     .profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.25rem); margin-top: clamp(1.5rem, 4vw, 2.5rem); }
     .profile-card { padding: clamp(1.05rem, 2.6vw, 1.65rem); border: 1px solid #9bc9bb; border-radius: 1.05rem; background: #e5f7f0; }
     .profile-card p { margin: .65rem 0 0; color: #274643; }
-    .profile-results { grid-column: 1 / -1; background: #b7dfd1; }
+    .profile-program, .profile-results { grid-column: 1 / -1; }
+    .profile-results { background: #b7dfd1; }
     .profile-link { display: inline-block; margin-top: .75rem; color: #173c34; font-weight: 730; text-underline-offset: .2em; }
     .projects { padding-block: clamp(3.3rem, 6.7vw, 6rem); }
     .projects > .intro { margin-top: .75rem; margin-bottom: 1.75rem; }
@@ -175,6 +176,12 @@
         </div>
 
         <div class="profile-grid">
+          <article class="profile-card profile-program" id="top-it">
+            <h3>Программа Топ-ИТ в ГУАП</h3>
+            <p>Профиль «Прикладной искусственный интеллект и наука о данных» входит в программу подготовки ИТ-специалистов, которую ГУАП реализует вместе с индустриальными партнёрами. Учёба начинается с программирования, алгоритмов и баз данных, а затем переходит к аналитике, машинному обучению и разработке ИИ-систем.</p>
+            <p>Основные профессиональные роли — аналитик данных и BI-аналитик. Учебный план также включает инженерию данных, командные ИТ-проекты и практику, а на выпускном курсе предусмотрена работа над ВКР с индустриальным партнёром.</p>
+            <a class="profile-link" href="https://guap.ru/top-it/progr">Учебный план и описание программы на сайте ГУАП</a>
+          </article>
           <article class="profile-card">
             <h3>Как я понимаю программу</h3>
             <p>Для меня прикладной ИИ начинается с конкретной задачи. Сначала нужно собрать и проверить данные, затем выбрать способ анализа или обучить модель, оценить ошибки и понять, можно ли использовать результат в приложении. Особенно интересно узнать, как строятся рекомендации и как проверить, действительно ли они помогают пользователю.</p>
